@@ -24,7 +24,7 @@
 
 ---
 
-## 📋 Table of Content
+## 📋 Table of Contents
 
 - [🚀 Features](#-features)
 - [🏗️ Architecture](#️-architecture)
