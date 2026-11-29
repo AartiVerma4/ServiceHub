@@ -4,7 +4,7 @@
 
 <br/>
 
-<h3>India's Premium On-Demand Home Services Marketplace</h3>
+<h3>India's Premium On-Demand Home Services Marketplac</h3>
 
 <p>
   Book verified professionals for Cleaning, AC Repair, Salon, Plumbing, Electrician &amp; Pest Control — right from your doorstep.
