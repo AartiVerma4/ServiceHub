@@ -49,7 +49,7 @@
 ## 🚀 Features
 
 ### For Customers
-| Feature | Description |
+| Feature | Descriptio|
 |---|---|
 | 🔍 **Service Discovery** | Browse & filter 50+ services across 6 categories with dynamic surge pricing |
 | 🛒 **Multi-Service Cart** | Add multiple services, apply coupons, and view real-time price breakdown |
